@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "humanstereo"
+version = "0.1.0"
+description = "HumanStereo: A large-scale synthetic stereo dataset of human avatars for NeurIPS 2026 Datasets & Benchmarks."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "mediapipe",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["humanstereo*"]

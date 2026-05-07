@@ -1,0 +1,18 @@
+[submodule "third_party/FoundationStereo"]
+	path = third_party/FoundationStereo
+	url = https://github.com/NVlabs/FoundationStereo.git
+[submodule "third_party/DepthAnythingV2"]
+	path = third_party/DepthAnythingV2
+	url = https://github.com/DepthAnything/Depth-Anything-V2.git
+[submodule "third_party/mast3r"]
+	path = third_party/mast3r
+	url = https://github.com/naver/mast3r.git
+[submodule "third_party/IGEV-plusplus"]
+	path = third_party/IGEV-plusplus
+	url = https://github.com/gangweix/IGEV-plusplus.git
+[submodule "third_party/RAFT-Stereo"]
+	path = third_party/RAFT-Stereo
+	url = https://github.com/princeton-vl/RAFT-Stereo.git
+[submodule "third_party/Context-Stereo"]
+	path = third_party/Context-Stereo
+	url = https://github.com/shidifen12/Context-Stereo.git
